@@ -2,4 +2,6 @@
 
 My archive of downloaded cup posters and their other assets extraced with the help of archive.org and the Wayback Machine
 
-Note: Some may be misplaced
+From S8 To latest
+
+Note: Some may be misplaced or empty
